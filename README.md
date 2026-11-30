@@ -46,6 +46,7 @@ shared apparatus (linting, tests, CI, release) exists once for all of them.
 | `packages/foto` | photo workflow tools — enrich RAW and JPEG with place, series and keywords (`mkn-foto`) | released |
 | `packages/audio` | audio tools — make documents listenable: EPUB, PDF, text or photo → M4B with chapters (`mkn-mp4-local`, `mkn-mp4-gemini`) | released |
 | `packages/dokument` | document reading — PDF, scan or photo read from the page image by two models of different providers; only what both read alike is taken over, the rest goes to a review list with a reason (`mkn-dokument lesen`, `seiten`, `ablesen`); EPUB without a model (`epub`) | released |
+| `packages/wissen` | knowledge chain reference — how a source (book, video, PDF, image, web page, recording) becomes a checked document: input kinds, evaluation levels, checks, file-name notation; building blocks without a model (`mkn_wissen.notation`, `stufen`, `zitatgrenze`) | library only, not yet released |
 
 What each tool is for, how to call it and where it stands:
 **[docs/TOOLS.md](docs/TOOLS.md)**. Versions are on the

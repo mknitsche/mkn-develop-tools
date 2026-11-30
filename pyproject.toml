@@ -35,6 +35,7 @@ pythonpath = [
     "packages/foto/src",
     "packages/audio/src",
     "packages/dokument/src",
+    "packages/wissen/src",
 ]
 addopts = "-q --strict-markers --strict-config"
 xfail_strict = true
