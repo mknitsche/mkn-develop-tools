@@ -9,6 +9,7 @@ members = [
     "mkn-dokument",
     "mkn-foto",
     "mkn-kern",
+    "mkn-wissen",
 ]
 
 [[package]]
@@ -217,7 +218,7 @@ dev = [
 
 [[package]]
 name = "mkn-dokument"
-version = "0.4.0"
+version = "0.5.0"
 source = { editable = "packages/dokument" }
 dependencies = [
     { name = "defusedxml" },
@@ -262,6 +263,24 @@ requires-dist = [
 name = "mkn-kern"
 version = "0.3.0"
 source = { editable = "packages/kern" }
+
+[[package]]
+name = "mkn-wissen"
+version = "0.1.0"
+source = { editable = "packages/wissen" }
+
+[package.optional-dependencies]
+dev = [
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8" },
+    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.6" },
+]
+provides-extras = ["dev"]
 
 [[package]]
 name = "networkx"

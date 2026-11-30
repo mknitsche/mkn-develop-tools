@@ -41,6 +41,15 @@
       "extra-files": [
         "src/mkn_dokument/__init__.py"
       ]
+    },
+    "packages/wissen": {
+      "release-type": "python",
+      "package-name": "mkn-wissen",
+      "component": "wissen",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        "src/mkn_wissen/__init__.py"
+      ]
     }
   },
   "signoff": "Matthias Nitsche <266421433+mknitsche@users.noreply.github.com>"

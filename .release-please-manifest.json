@@ -2,5 +2,6 @@
   "packages/foto": "0.3.0",
   "packages/kern": "0.3.0",
   "packages/audio": "0.3.2",
-  "packages/dokument": "0.5.0"
+  "packages/dokument": "0.5.0",
+  "packages/wissen": "0.0.0"
 }

@@ -23,6 +23,7 @@ uv run mkn-dokument --help
 | [`mkn-dokument`](../packages/dokument/README.md) | Read documents you cannot afford to misread | `mkn-dokument lesen`, `seiten`, `ablesen`, `epub`, `deckblatt` | released, in daily use |
 | [`mkn-audio`](../packages/audio/README.md) | Turn a document into an audio file with chapters | `mkn-mp4-local`, `mkn-mp4-gemini` | released, in use |
 | [`mkn-foto`](../packages/foto/README.md) | Enrich photos with place, series and keywords | `mkn-foto` | released, in use |
+| [`mkn-wissen`](../packages/wissen/README.md) | Reference of a knowledge chain: from a source to a checked document | library only | not yet released |
 | [`mkn-kern`](../packages/kern/README.md) | Shared foundation of the packages above | library only | released |
 
 ## mkn-dokument — read documents
@@ -79,6 +80,26 @@ folder stays untouched: `mkn-foto <folder>`; `mkn-foto --help` lists the options
 
 **Needs:** ExifTool on `PATH`; a model provider only for the optional keyword
 step.
+
+## mkn-wissen — reference of a knowledge chain
+
+**For:** anyone who turns books, videos, PDFs, images, web pages or recordings
+into checked documents and wants one precise description of how that is done.
+
+**What it is:** the README describes the chain step by step — input kinds,
+evaluation levels (`kurz`, `standard`, `umfassend`, `impuls`, `extrakt`), the
+checks each level runs (faithfulness to the original with a locator, sources
+fetched and read by the tool itself, a quotation limit), the document and its
+filing, the entry with its class and edges, and the protection level. The chain
+itself is not part of the package; it depends on its environment.
+
+| Module | Does |
+|---|---|
+| `mkn_wissen.notation` | build, check and split file names `yyyy[-mm[-dd]]-author-shorttitle[-<form>][_vNN].<ext>` |
+| `mkn_wissen.stufen` | input kinds, levels, checks, steps, classes and edges as data |
+| `mkn_wissen.zitatgrenze` | no verbatim run of 30 words or more shared by the original and your own text |
+
+**Needs:** nothing but the standard library. The documentation is in German.
 
 ## mkn-kern — shared foundation
 

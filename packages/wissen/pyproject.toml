@@ -1,0 +1,31 @@
+[project]
+name = "mkn-wissen"
+version = "0.1.0"
+description = "Die Wissenskette als Referenz: Datei-Notation der Ablage bilden und zerlegen, Auswertungsstufen und Eingangsarten als Daten, Zitatgrenze ohne Modell"
+requires-python = ">=3.12"
+license = "AGPL-3.0-or-later"
+authors = [{ name = "Matthias Nitsche" }]
+readme = "README.md"
+# Keine Abhaengigkeit: nur die Standardbibliothek.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mkn_wissen"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
