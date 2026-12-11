@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.0 (2026-12-11)
+
+
+### Features
+
+* **wissen:** mkn-wissen 0.1.0 - reference of a knowledge chain ([#62](https://github.com/mknitsche/mkn-develop-tools/issues/62)) ([e8bbad4](https://github.com/mknitsche/mkn-develop-tools/commit/e8bbad448f5f7cc42e8e304858f2518fdff8d784))
+
 ## 0.1.0 (2026-11-30)
 
 ### Features
