@@ -15,7 +15,8 @@ with, or originating from the copyright holder.
 
 THIRD-PARTY COMPONENTS
 ----------------------
-Third-party dependencies keep their own licences. Where a package bundles or
-requires external components, they are listed in that package's THIRD-PARTY.md.
+Third-party dependencies keep their own licences. The external components a
+package requires are listed in that package's README.md and pyproject.toml.
 This project relies on, but does not distribute, ExifTool (by Phil Harvey,
-Artistic/GPL) - it is invoked as an external programme.
+Artistic/GPL), FFmpeg and Rubber Band - they are invoked as external
+programmes.
