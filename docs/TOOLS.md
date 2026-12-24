@@ -23,7 +23,7 @@ uv run mkn-dokument --help
 | [`mkn-dokument`](../packages/dokument/README.md) | Read documents you cannot afford to misread | `mkn-dokument lesen`, `seiten`, `ablesen`, `epub`, `deckblatt` | released, in daily use |
 | [`mkn-audio`](../packages/audio/README.md) | Turn a document into an audio file with chapters | `mkn-mp4-local`, `mkn-mp4-gemini` | released, in use |
 | [`mkn-foto`](../packages/foto/README.md) | Enrich photos with place, series and keywords | `mkn-foto` | released, in use |
-| [`mkn-wissen`](../packages/wissen/README.md) | Reference of a knowledge chain: from a source to a checked document | library only | not yet released |
+| [`mkn-wissen`](../packages/wissen/README.md) | Reference of a knowledge chain: from a source to a checked document | library only | released |
 | [`mkn-kern`](../packages/kern/README.md) | Shared foundation of the packages above | library only | released |
 
 ## mkn-dokument — read documents
